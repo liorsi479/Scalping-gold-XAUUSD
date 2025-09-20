@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://scalping-gold-ea-robot-for-algotrade.netlify.app/sitemap.xml
